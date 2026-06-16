@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11819.183
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "KafkaConsumerSetup", "RabbitMQConsumerSetup\RabbitMQConsumerSetup.vdproj", "{8083059F-30ED-54EE-D684-E6C6EF0EA541}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "kafkaConsumer", "RabbitMQConsumer\kafkaConsumer.csproj", "{F75FD009-9761-6595-FF5B-011AEFDB5EAF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KafkaProducer", "RabbitMQProducer\KafkaProducer.csproj", "{E4CA489D-9A64-DB82-36D3-DF284A4BD91D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8083059F-30ED-54EE-D684-E6C6EF0EA541}.Debug|Any CPU.ActiveCfg = Debug
+		{8083059F-30ED-54EE-D684-E6C6EF0EA541}.Debug|x64.ActiveCfg = Debug
+		{8083059F-30ED-54EE-D684-E6C6EF0EA541}.Debug|x86.ActiveCfg = Debug
+		{8083059F-30ED-54EE-D684-E6C6EF0EA541}.Release|Any CPU.ActiveCfg = Release
+		{8083059F-30ED-54EE-D684-E6C6EF0EA541}.Release|x64.ActiveCfg = Release
+		{8083059F-30ED-54EE-D684-E6C6EF0EA541}.Release|x86.ActiveCfg = Release
+		{F75FD009-9761-6595-FF5B-011AEFDB5EAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F75FD009-9761-6595-FF5B-011AEFDB5EAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F75FD009-9761-6595-FF5B-011AEFDB5EAF}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{F75FD009-9761-6595-FF5B-011AEFDB5EAF}.Debug|x64.Build.0 = Debug|Any CPU
+		{F75FD009-9761-6595-FF5B-011AEFDB5EAF}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{F75FD009-9761-6595-FF5B-011AEFDB5EAF}.Debug|x86.Build.0 = Debug|Any CPU
+		{F75FD009-9761-6595-FF5B-011AEFDB5EAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F75FD009-9761-6595-FF5B-011AEFDB5EAF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F75FD009-9761-6595-FF5B-011AEFDB5EAF}.Release|x64.ActiveCfg = Release|Any CPU
+		{F75FD009-9761-6595-FF5B-011AEFDB5EAF}.Release|x64.Build.0 = Release|Any CPU
+		{F75FD009-9761-6595-FF5B-011AEFDB5EAF}.Release|x86.ActiveCfg = Release|Any CPU
+		{F75FD009-9761-6595-FF5B-011AEFDB5EAF}.Release|x86.Build.0 = Release|Any CPU
+		{E4CA489D-9A64-DB82-36D3-DF284A4BD91D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E4CA489D-9A64-DB82-36D3-DF284A4BD91D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E4CA489D-9A64-DB82-36D3-DF284A4BD91D}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{E4CA489D-9A64-DB82-36D3-DF284A4BD91D}.Debug|x64.Build.0 = Debug|Any CPU
+		{E4CA489D-9A64-DB82-36D3-DF284A4BD91D}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{E4CA489D-9A64-DB82-36D3-DF284A4BD91D}.Debug|x86.Build.0 = Debug|Any CPU
+		{E4CA489D-9A64-DB82-36D3-DF284A4BD91D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E4CA489D-9A64-DB82-36D3-DF284A4BD91D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E4CA489D-9A64-DB82-36D3-DF284A4BD91D}.Release|x64.ActiveCfg = Release|Any CPU
+		{E4CA489D-9A64-DB82-36D3-DF284A4BD91D}.Release|x64.Build.0 = Release|Any CPU
+		{E4CA489D-9A64-DB82-36D3-DF284A4BD91D}.Release|x86.ActiveCfg = Release|Any CPU
+		{E4CA489D-9A64-DB82-36D3-DF284A4BD91D}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CB4720F2-F26F-401E-8FFD-B940BF2667D9}
+	EndGlobalSection
+EndGlobal
